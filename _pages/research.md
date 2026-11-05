@@ -102,6 +102,15 @@ Our research integrates TMS, neuroimaging, and cognitive assessment to understan
 
   <article class="tmslab-grant-card">
     <div class="tmslab-grant-card-head">
+      <span class="tmslab-grant-type-pill">R56</span>
+      <span class="tmslab-grant-agency-pill">NIH/NIA</span>
+    </div>
+    <h3 class="tmslab-grant-title">Plasticity Reserve in Alzheimer's Disease: Longitudinal Insights from Preclinical and Prodromal Stages</h3>
+    <p class="tmslab-grant-meta">PI: Ying-hui Chou <span class="tmslab-dot">·</span> 09/2026 – 08/2027</p>
+  </article>
+
+  <article class="tmslab-grant-card">
+    <div class="tmslab-grant-card-head">
       <span class="tmslab-grant-agency-pill">McKnight</span>
     </div>
     <h3 class="tmslab-grant-title">Targeting Sleep to Preserve Memory: Accelerated Theta Burst Stimulation and At-Home Sleep EEG to Enhance Cognitive Health in Aging</h3>
