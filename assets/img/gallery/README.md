@@ -1,6 +1,19 @@
 # Gallery photo naming convention
 
-Add photos to this folder with filenames in this format:
+Put each photo in the subfolder for its section of the gallery page:
+
+| Folder | Section on the page |
+| --- | --- |
+| `conferences/` | Conferences & Posters |
+| `talks-workshops/` | Talks, Workshops & Visitors |
+| `research/` | Research in Action |
+| `students/` | Student Highlights (defenses, graduations, awards) |
+| `outreach/` | Community Outreach |
+| `lab-life/` | Lab Life (celebrations, dinners, group photos) |
+
+A photo left directly in this folder still shows, under "More Moments".
+
+Name files in this format:
 
     YYYY-MM-DD_short_description.jpg
 
