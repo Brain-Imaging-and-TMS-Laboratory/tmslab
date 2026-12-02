@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Hangbin for receiving the Master's Poster Presentation Award.
+🏆 Congratulations to Hangbin Zhang for receiving the Master's Poster Presentation Award!

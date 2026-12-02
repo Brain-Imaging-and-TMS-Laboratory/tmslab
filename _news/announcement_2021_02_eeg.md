@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-New equipment! The TMS-compatible EEG system is delivered.
+🔬 New equipment! The TMS-compatible EEG system is delivered.

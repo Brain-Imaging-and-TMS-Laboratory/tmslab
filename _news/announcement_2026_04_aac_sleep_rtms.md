@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our AAC grant, "Sleep as a Therapeutic Gateway: rTMS Enhancement of CSF Dynamics and Alzheimer's Biomarkers in MCI," has been funded.
+💰 New grant! Our AAC project **"Sleep as a Therapeutic Gateway: rTMS Enhancement of CSF Dynamics and Alzheimer's Biomarkers in MCI"** has been funded!

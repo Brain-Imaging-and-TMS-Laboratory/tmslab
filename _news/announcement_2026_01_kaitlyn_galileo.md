@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Kaitlyn for being selected as a Galileo Circle Scholar.
+🏆 Congratulations to Kaitlyn Lai for being selected as a Galileo Circle Scholar!

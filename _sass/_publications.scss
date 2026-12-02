@@ -48,7 +48,7 @@
     margin-top: 0;
 
     li {
-      margin-bottom: 1rem;
+      margin-bottom: 0.7rem;
 
       .preview {
         display: inline-block;
@@ -78,8 +78,40 @@
         }
       }
 
+      /* Compact entry: the title (which links to the paper), then
+         a single smaller line that runs authors · journal, year ·
+         note together. The button row only shows if it has buttons. */
       .title {
         font-weight: bolder;
+        line-height: 1.35;
+
+        a {
+          color: inherit;
+          text-decoration: none;
+
+          &:hover {
+            color: var(--global-theme-color);
+            text-decoration: underline;
+          }
+        }
+      }
+
+      .author,
+      .periodical {
+        display: inline;
+        font-size: 0.9rem;
+        line-height: 1.45;
+        color: var(--global-text-color-light);
+      }
+
+      .periodical::before,
+      .periodical .pub-note::before {
+        content: "\00b7";
+        margin: 0 0.4em;
+      }
+
+      .links:not(:has(a)) {
+        display: none;
       }
 
       .author {

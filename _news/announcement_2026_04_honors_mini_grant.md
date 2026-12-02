@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Carol Chen and Shraddha Dwivedi for winning first place at the Honors Pinnacle Conference in the Exploratory Mini Grant category! Special thanks to Mark Sundman for his outstanding mentorship and support of their work.
+🏆 Congratulations to Carol Chen and Shraddha Dwivedi for winning first place at the Honors Pinnacle Conference in the Exploratory Mini Grant category! 🙏 Special thanks to Mark Sundman for his outstanding mentorship and support of their work.

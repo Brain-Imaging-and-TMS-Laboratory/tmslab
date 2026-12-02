@@ -12,6 +12,18 @@ Most day-to-day updates touch just one file. Commit the change on the `main` bra
 
 ### Add a news item (shows up in the ticker + /news)
 
+**Icons** — every news item starts with one icon for its type, so the list is easy to scan:
+
+| Icon | Use for |
+| --- | --- |
+| 📄 | Publications (accepted or published papers) |
+| 💰 | Grants and funding (including donor funding) |
+| 🏆 | Awards, scholarships, fellowships, travel awards |
+| 🎓 | Academic milestones (defenses, comprehensive exams, admissions) |
+| 👋 | New lab members |
+| 🔬 | New equipment |
+| 🙏 | Placed before a "Special thanks to …" sentence inside any item |
+
 **Easiest way** — from the repo folder, run (date first, then the text):
 
 ```bash
@@ -62,7 +74,7 @@ Drop any `.jpg` / `.jpeg` / `.png` / `.webp` file into `assets/img/hero/`. It au
 
 ### Add a gallery photo
 
-Drop the file into `assets/img/gallery/` with filename `YYYY-MM-DD_short-description.jpg`. Date becomes the caption label; filename (minus date) becomes the caption text. See `assets/img/gallery/README.md` for details.
+Drop the file into the matching category subfolder of `assets/img/gallery/` (e.g. `conferences/`, `lab-life/`) with filename `YYYY-MM-DD_short-description.jpg`. Date becomes the caption label; filename (minus date) becomes the caption text. See `assets/img/gallery/README.md` for details.
 
 ### Edit a page (People, Research, Contact, Participate)
 

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Dr. Yu-Chin Allison Chen for successfully defending her dissertation! 🎓
+🎓 Congratulations to Dr. Yu-Chin Allison Chen for successfully defending her dissertation!

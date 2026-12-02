@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Hangbin for receiving the 2026 CogSci Graduate Summer Fellowship!!
+🏆 Congratulations to Hangbin for receiving the 2026 CogSci Graduate Summer Fellowship!

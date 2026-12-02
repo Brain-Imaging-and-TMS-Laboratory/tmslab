@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Reyna has been selected to receive donor funding to support her research on aging and Alzheimer's disease. Very well deserved, Reyna!
+💰 Reyna has been selected to receive donor funding to support her research on aging and Alzheimer's disease. Very well deserved, Reyna!

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our manuscript, "Identifying Cognitive Subgroups in Older Adults from Community Data with Hierarchical Cluster Analysis," has been accepted for publication in GeroScience. Congratulations to the team!
+📄 Our manuscript "[Identifying Cognitive Subgroups in Older Adults from Community Data with Hierarchical Cluster Analysis](https://doi.org/10.1007/s11357-026-02411-8)" is accepted by *GeroScience*! Congratulations to the team!

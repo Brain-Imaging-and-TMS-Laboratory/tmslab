@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-New grant! Our R21 project **"Interleaved TMS-fMRI for Hippocampal Stimulation: Modeling Dose-Response Relationship in Amnestic Mild Cognitive Impairment"** is funded by NIH/NIA!
+💰 New grant! Our R21 project **"Interleaved TMS-fMRI for Hippocampal Stimulation: Modeling Dose-Response Relationship in Amnestic Mild Cognitive Impairment"** is funded by NIH/NIA!

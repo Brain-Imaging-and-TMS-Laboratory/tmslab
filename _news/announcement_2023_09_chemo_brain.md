@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our manuscript "Transcranial magnetic stimulation for the treatment of chemo brain" has been accepted for publication in *Sensors*!
+📄 Our manuscript "[Transcranial magnetic stimulation for the treatment of chemo brain](https://doi.org/10.3390/s23198017)" has been accepted for publication in *Sensors*!

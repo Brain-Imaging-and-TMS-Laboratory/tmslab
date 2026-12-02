@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I’m happy to share that Yilin successfully defended her dissertation on June 13, 2024—congratulations to her on this wonderful achievement! 🎉
+🎓 Congratulations to Dr. Yilin Liu for successfully defending her dissertation!

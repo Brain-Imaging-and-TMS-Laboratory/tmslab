@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Rudolph Rodriguez's manuscript "Chemobrain: The Unspoken Reality of Life After Cancer" is accepted for publication by *Harvard Brain*! Great work, Rudy!
+📄 Rudolph Rodriguez's manuscript "Chemobrain: The Unspoken Reality of Life After Cancer" is accepted for publication by *Harvard Brain*! Great work, Rudy!

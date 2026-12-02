@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations, Gavin, on being selected as a 2025 Galileo Circle Scholar.
+🏆 Congratulations to Gavin Arnold for being selected as a 2025 Galileo Circle Scholar!

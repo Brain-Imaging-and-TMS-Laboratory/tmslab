@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Reyna for successfully passing the Master's project defense!!
+🎓 Congratulations to Reyna for successfully passing the Master's project defense!

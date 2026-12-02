@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to JD for successfully defending his dissertation. We are so proud of you!
+🎓 Congratulations to Dr. JD Hall for successfully defending his dissertation! We are so proud of you!

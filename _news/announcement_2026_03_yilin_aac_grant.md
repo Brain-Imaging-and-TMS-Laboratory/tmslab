@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Yilin's application to the Arizona Alzheimer's Consortium (AAC) Developmental Project, "Precision Neuromodulation for Cognitive Aging: Leveraging BrainAGE to Predict and Personalize rTMS Response," has been selected for funding beginning July 1, 2026.
+💰 New grant! Yilin's Arizona Alzheimer's Consortium (AAC) Developmental Project **"Precision Neuromodulation for Cognitive Aging: Leveraging BrainAGE to Predict and Personalize rTMS Response"** has been selected for funding beginning July 1, 2026!

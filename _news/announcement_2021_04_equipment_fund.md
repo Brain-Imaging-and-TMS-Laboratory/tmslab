@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Dr. Ying-hui Chou has been awarded an Enhancement of Equipment Fund by the University of Arizona for the MRI-compatible Transcranial Magnetic Stimulation System!
+💰 Dr. Ying-hui Chou has been awarded an Enhancement of Equipment Fund by the University of Arizona for the MRI-compatible Transcranial Magnetic Stimulation System!

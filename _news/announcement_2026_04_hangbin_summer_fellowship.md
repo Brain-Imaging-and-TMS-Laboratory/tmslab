@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Hangbin for being selected to receive the Graduate Summer Fellowship!
+🏆 Congratulations to Hangbin for being selected to receive the Graduate Summer Fellowship!

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our meta-analysis "[Cortical excitability and plasticity in Alzheimer's disease and mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/35680080/)" was published in *Ageing Research Reviews*!
+📄 Our meta-analysis "[Cortical excitability and plasticity in Alzheimer's disease and mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/35680080/)" was published in *Ageing Research Reviews*!

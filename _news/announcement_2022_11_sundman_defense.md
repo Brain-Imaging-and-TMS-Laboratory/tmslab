@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Dr. Mark Sundman for successfully defending his dissertation! 🎓
+🎓 Congratulations to Dr. Mark Sundman for successfully defending his dissertation!

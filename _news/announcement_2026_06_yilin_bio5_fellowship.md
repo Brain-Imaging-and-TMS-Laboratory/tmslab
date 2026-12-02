@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Yilin's application "Brain Age Gap–Guided Dose Optimization for rTMS Non-Responders" has been selected as an awardee for 2026 BIO5 Postdoctoral Fellowship. Congratulations, Yilin!!
+🏆 Yilin's application **"Brain Age Gap–Guided Dose Optimization for rTMS Non-Responders"** has been selected as an awardee for the 2026 BIO5 Postdoctoral Fellowship! Congratulations, Yilin!

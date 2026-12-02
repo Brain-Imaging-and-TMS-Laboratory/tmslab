@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Mark Sundman for receiving the Galileo Circle Graduate Scholars Award! 🏆
+🏆 Congratulations to Mark Sundman for receiving the Galileo Circle Graduate Scholars Award!

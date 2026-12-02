@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Hangbin for being selected for the Galileo Circle Scholarship for the 2026–2027 academic year. This is extremely well deserved.
+🏆 Congratulations to Hangbin for being selected for the Galileo Circle Scholarship for the 2026–2027 academic year! This is extremely well deserved.

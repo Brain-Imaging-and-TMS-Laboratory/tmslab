@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Welcoming new members to the lab! 🎉
+👋 Welcoming new members to the lab!

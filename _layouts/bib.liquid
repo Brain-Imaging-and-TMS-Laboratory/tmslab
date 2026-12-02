@@ -32,7 +32,27 @@
   <!-- Entry bib key -->
   <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails and entry.preview %}col-sm-10{% else %}col-sm-12{% endif %}">
     <!-- Title -->
-    <div class="title">{{ entry.title }}</div>
+    {%- comment -%}
+      The title itself is the link to the paper (html = {...} in
+      papers.bib), so there is no separate "HTML" button row.
+    {%- endcomment -%}
+    {%- assign title_url = nil -%}
+    {%- if entry.html -%}
+      {%- if entry.html contains '://' -%}
+        {%- assign title_url = entry.html -%}
+      {%- else -%}
+        {%- assign title_url = entry.html | prepend: '/assets/html/' | relative_url -%}
+      {%- endif -%}
+    {%- elsif entry.doi -%}
+      {%- assign title_url = entry.doi | prepend: 'https://doi.org/' -%}
+    {%- endif -%}
+    <div class="title">
+      {%- if title_url -%}
+        <a href="{{ title_url }}" target="_blank" rel="noopener">{{ entry.title }}</a>
+      {%- else -%}
+        {{ entry.title }}
+      {%- endif -%}
+    </div>
     <!-- Author -->
     <div class="author">
       {% assign author_array_size = entry.author_array | size %}
@@ -164,11 +184,11 @@
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
+    {%- comment -%} Journal, year and note share one line; CSS runs it on after the authors. {%- endcomment -%}
     <div class="periodical">
       {{ periodical | strip }}
-    </div>
-    <div class="periodical">
-      {{ entry.note | strip }}
+      {%- assign entry_note = entry.note | strip -%}
+      {%- if entry_note != "" -%}<span class="pub-note">{{ entry_note }}</span>{%- endif -%}
     </div>
 
     <!-- Links/Buttons -->
@@ -181,9 +201,7 @@
       {% if entry.abstract %}
         <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
       {% endif %}
-      {% if entry.doi %}
-        <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
-      {% endif %}
+
       {% if entry.arxiv %}
         <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
       {% endif %}
@@ -192,13 +210,6 @@
       {% endif %}
       {% if entry.bibtex_show %}
         <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
-      {% endif %}
-      {% if entry.html %}
-        {% if entry.html contains '://' %}
-          <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button">HTML</a>
-        {% else %}
-          <a href="{{ entry.html | prepend: '/assets/html/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">HTML</a>
-        {% endif %}
       {% endif %}
       {% if entry.pdf %}
         {% if entry.pdf contains '://' %}

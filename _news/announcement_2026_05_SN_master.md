@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Sarah on successfully passing her Master's Project Defense!
+🎓 Congratulations to Sarah on successfully passing her Master's Project Defense!

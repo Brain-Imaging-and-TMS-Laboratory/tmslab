@@ -28,8 +28,8 @@ Our research integrates TMS, neuroimaging, and cognitive assessment to understan
     </div>
     <div class="tmslab-theme-content">
       <h3 class="tmslab-theme-title">Memory &amp; cognition enhancement</h3>
-      <p class="tmslab-theme-description">Using neuroimaging and individualized targeting, we are developing image-guided TMS protocols to enhance memory in older adults and those at risk for Alzheimer's disease. By personalizing stimulation targets with resting-state connectivity, hippocampal anatomy, and white-matter pathways, we aim to move beyond one-size-fits-all protocols and improve therapeutic outcomes.</p>
-      <p class="tmslab-theme-examples"><em>Examples:</em> Chen et al. 2022 (<em>PNAS</em>); Chou et al. 2020 (<em>Neurobiology of Aging</em>).</p>
+      <p class="tmslab-theme-description">Using neuroimaging and individualized targeting, we are developing image-guided TMS protocols to enhance memory in older adults and those at risk for Alzheimer's disease. By personalizing stimulation targets with resting-state connectivity, hippocampal anatomy, and white-matter pathways, we aim to move beyond one-size-fits-all protocols and improve therapeutic outcomes. In mild cognitive impairment, diffusion-MRI-guided theta burst stimulation enhanced memory and functional connectivity along the targeted white-matter pathway, and our current trials test accelerated, personalized theta-burst protocols that deliver multiple sessions per day.</p>
+      <p class="tmslab-theme-examples"><em>Examples:</em> <a href="https://doi.org/10.1073/pnas.2113778119" target="_blank" rel="noopener">Chen et al. 2022</a> (<em>PNAS</em>); <a href="https://doi.org/10.1016/j.neurobiolaging.2019.08.020" target="_blank" rel="noopener">Chou et al. 2020</a> (<em>Neurobiology of Aging</em>).</p>
     </div>
   </article>
 
@@ -39,8 +39,8 @@ Our research integrates TMS, neuroimaging, and cognitive assessment to understan
     </div>
     <div class="tmslab-theme-content">
       <h3 class="tmslab-theme-title">Plasticity &amp; brain health</h3>
-      <p class="tmslab-theme-description">Using TMS probes of cortical plasticity &mdash; including homeostatic metaplasticity, short afferent inhibition, and motor thresholds &mdash; we are characterizing brain health across aging. These measures hold promise as early biomarkers of cognitive decline and predictors of therapeutic response.</p>
-      <p class="tmslab-theme-examples"><em>Examples:</em> Sundman et al. 2024 (<em>Aging Brain</em>); Sundman et al. 2020 (<em>Brain Communications</em>).</p>
+      <p class="tmslab-theme-description">Using TMS probes of cortical plasticity &mdash; including homeostatic metaplasticity, short afferent inhibition, and motor thresholds &mdash; we are characterizing brain health across aging. These measures hold promise as early biomarkers of cognitive decline and predictors of therapeutic response: short afferent inhibition discriminates cognitive status in older adults without dementia, and homeostatic metaplasticity is diminished in cognitively impaired adults. We are also examining whether TMS can modulate the glymphatic system, the brain's waste-clearance pathway, in older adults.</p>
+      <p class="tmslab-theme-examples"><em>Examples:</em> <a href="https://doi.org/10.1016/j.nbas.2024.100123" target="_blank" rel="noopener">Sundman et al. 2024</a> (<em>Aging Brain</em>); <a href="https://doi.org/10.1016/j.neurobiolaging.2023.09.007" target="_blank" rel="noopener">Sundman et al. 2023</a> (<em>Neurobiology of Aging</em>); <a href="https://doi.org/10.1016/j.arr.2022.101660" target="_blank" rel="noopener">Chou et al. 2022</a> (<em>Ageing Research Reviews</em>); <a href="https://doi.org/10.1093/braincomms/fcaa203" target="_blank" rel="noopener">Sundman et al. 2020</a> (<em>Brain Communications</em>); <a href="https://doi.org/10.3389/fnagi.2025.1597311" target="_blank" rel="noopener">Sundman et al. 2025</a> (<em>Frontiers in Aging Neuroscience</em>).</p>
     </div>
   </article>
 
@@ -50,8 +50,8 @@ Our research integrates TMS, neuroimaging, and cognitive assessment to understan
     </div>
     <div class="tmslab-theme-content">
       <h3 class="tmslab-theme-title">Precision neuromodulation</h3>
-      <p class="tmslab-theme-description">Combining neuronavigation, white-matter-tract targeting, electric-field modeling, and accelerated TMS protocols, we are advancing the field toward more precise and individualized stimulation. Ongoing work extends these approaches toward closed-loop stimulation guided by real-time brain signals.</p>
-      <p class="tmslab-theme-examples"><em>Examples:</em> Chen et al. 2022 (<em>PNAS</em>); Zhang et al. 2025 (<em>Biological Psychiatry</em>).</p>
+      <p class="tmslab-theme-description">Combining neuronavigation, white-matter-tract targeting, electric-field modeling, and accelerated TMS protocols, we are advancing the field toward more precise and individualized stimulation. Recent work tests how reproducibly the connectome can be navigated to define stimulation targets, whether transcutaneous auricular vagus nerve stimulation can prime the brain's response to theta burst stimulation, and which cognitive and clinical domains benefit most from accelerated protocols. Ongoing work extends these approaches toward closed-loop stimulation guided by real-time brain signals.</p>
+      <p class="tmslab-theme-examples"><em>Examples:</em> <a href="https://doi.org/10.3389/fnhum.2024.1477049" target="_blank" rel="noopener">Liu et al. 2024</a> (<em>Frontiers in Human Neuroscience</em>); <a href="https://doi.org/10.1016/j.biopsych.2025.11.019" target="_blank" rel="noopener">Zhang et al. 2026</a> (<em>Biological Psychiatry</em>); <a href="https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.2013212/abstract" target="_blank" rel="noopener">Sundman et al. 2026</a> (<em>Frontiers in Human Neuroscience</em>).</p>
     </div>
   </article>
 
@@ -61,8 +61,8 @@ Our research integrates TMS, neuroimaging, and cognitive assessment to understan
     </div>
     <div class="tmslab-theme-content">
       <h3 class="tmslab-theme-title">Methodological advances</h3>
-      <p class="tmslab-theme-description">Using spatially-resolved EEG, connectomic analyses, and novel cognitive assessments, we are developing new tools to measure TMS-induced brain changes and detect subtle aging-related decline. This work supports both our therapeutic program and the broader field.</p>
-      <p class="tmslab-theme-examples"><em>Examples:</em> Frank et al. 2026 (<em>Frontiers in Human Neuroscience</em>); Liu et al. 2025 (<em>Frontiers in Aging Neuroscience</em>).</p>
+      <p class="tmslab-theme-description">Using spatially-resolved EEG, combined TMS-EEG, connectomic analyses, and novel cognitive assessments, we are developing new tools to measure TMS-induced brain changes and detect subtle aging-related decline. This includes a modified face-name associative memory exam, data-driven identification of cognitive subgroups in older adults from community data, and collaborative work on transcranial acoustoelectric imaging. This work supports both our therapeutic program and the broader field.</p>
+      <p class="tmslab-theme-examples"><em>Examples:</em> <a href="https://doi.org/10.3389/fnhum.2026.1741133" target="_blank" rel="noopener">Frank et al. 2026</a> (<em>Frontiers in Human Neuroscience</em>); <a href="https://doi.org/10.1007/s11357-026-02411-8" target="_blank" rel="noopener">Hall et al. 2026</a> (<em>GeroScience</em>); <a href="https://doi.org/10.3389/fnagi.2025.1592678" target="_blank" rel="noopener">Liu et al. 2025</a> (<em>Frontiers in Aging Neuroscience</em>); <a href="https://doi.org/10.1007/s11357-024-01075-6" target="_blank" rel="noopener">Hall et al. 2024</a> (<em>GeroScience</em>); <a href="https://doi.org/10.1088/1741-2552/ae7764" target="_blank" rel="noopener">Abu Farha et al. 2026</a> (<em>Journal of Neural Engineering</em>).</p>
     </div>
   </article>
 
@@ -72,8 +72,8 @@ Our research integrates TMS, neuroimaging, and cognitive assessment to understan
     </div>
     <div class="tmslab-theme-content">
       <h3 class="tmslab-theme-title">Cross-population applications</h3>
-      <p class="tmslab-theme-description">Extending TMS therapeutics beyond cognitive aging, we collaborate with clinical partners across diverse populations &mdash; including Parkinson's disease, stroke aphasia, post-chemotherapy cognitive impairment, and carotid disease &mdash; to advance neuromodulation as a translational tool.</p>
-      <p class="tmslab-theme-examples"><em>Examples:</em> Chou et al. 2015 (<em>JAMA Neurology</em>); Kielar et al. 2022 (<em>Clinical Neurophysiology</em>).</p>
+      <p class="tmslab-theme-description">Extending TMS therapeutics beyond cognitive aging, we collaborate with clinical partners across diverse populations &mdash; including Parkinson's disease, stroke aphasia, post-chemotherapy cognitive impairment, insomnia, and carotid disease &mdash; to advance neuromodulation as a translational tool.</p>
+      <p class="tmslab-theme-examples"><em>Examples:</em> <a href="https://doi.org/10.1001/jamaneurol.2014.4380" target="_blank" rel="noopener">Chou et al. 2015</a> (<em>JAMA Neurology</em>); <a href="https://doi.org/10.1016/j.clinph.2022.04.017" target="_blank" rel="noopener">Kielar et al. 2022</a> (<em>Clinical Neurophysiology</em>); <a href="https://doi.org/10.3390/s23198017" target="_blank" rel="noopener">Kuo et al. 2023</a> (<em>Sensors</em>); <a href="https://doi.org/10.3389/frsle.2024.1424083" target="_blank" rel="noopener">Huskey et al. 2024</a> (<em>Frontiers in Sleep</em>); <a href="https://doi.org/10.1097/sla.0000000000005555" target="_blank" rel="noopener">Zhou et al. 2022</a> (<em>Annals of Surgery</em>).</p>
     </div>
   </article>
 

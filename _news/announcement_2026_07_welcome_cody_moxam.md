@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Welcome to Cody Moxam, who joins the lab as an MD/PhD student at the University of Arizona!
+👋 Welcome to Cody Moxam, who joins the lab as an MD/PhD student at the University of Arizona!

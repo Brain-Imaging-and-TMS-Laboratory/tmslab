@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-New equipment! Our MRI-compatible TMS and Navigation Systems were delivered today.
+🔬 New equipment! Our MRI-compatible TMS and Navigation Systems were delivered today.

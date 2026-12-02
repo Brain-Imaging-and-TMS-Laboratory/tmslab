@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations, Gavin, on receiving the 2025 Biochemistry Outstanding Junior Award.
+🏆 Congratulations to Gavin Arnold for receiving the 2025 Biochemistry Outstanding Junior Award!

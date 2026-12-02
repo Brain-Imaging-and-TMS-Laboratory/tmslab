@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Dr. Ying-hui Chou, who has been awarded a Faculty Seed Grant by the University of Arizona!
+💰 Congratulations to Dr. Ying-hui Chou, who has been awarded a Faculty Seed Grant by the University of Arizona!

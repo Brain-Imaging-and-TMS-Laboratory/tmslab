@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulations to Hangbin, Jake, and Shraddha. Their meta-analysis, "Domain-Specific Efficacy of Accelerated Repetitive Transcranial Magnetic Stimulation in Neuropsychiatric Disorders: A Systematic Review and Meta-Analysis," has been accepted for publication in Biological Psychiatry (impact factor: 9.0).
+📄 Congratulations to Hangbin, Jake, and Shraddha! Their meta-analysis "[Domain-Specific Efficacy of Accelerated Repetitive Transcranial Magnetic Stimulation in Neuropsychiatric Disorders: A Systematic Review and Meta-Analysis](https://doi.org/10.1016/j.biopsych.2025.11.019)" is accepted by *Biological Psychiatry* (impact factor: 9.0)!

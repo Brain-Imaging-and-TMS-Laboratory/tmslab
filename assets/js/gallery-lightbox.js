@@ -33,17 +33,25 @@
   let currentIndex = -1;
   let lastFocus = null;
 
+  // Photos the arrows step through: everything in the clicked
+  // photo's collection, including ones still behind "Show all".
+  let visible = items;
+
   function show(idx) {
-    currentIndex = (idx + items.length) % items.length;
-    const it = items[currentIndex];
+    currentIndex = (idx + visible.length) % visible.length;
+    const it = visible[currentIndex];
     lbImg.src = it.getAttribute("data-full");
     lbImg.alt = it.getAttribute("data-caption") || "";
     lbCap.textContent = it.getAttribute("data-caption") || "";
   }
 
-  function open(idx) {
+  function open(it) {
     lastFocus = document.activeElement;
-    show(idx);
+    const section = it.closest("[data-gallery-section]");
+    visible = items.filter(function (el) {
+      return !section || el.closest("[data-gallery-section]") === section;
+    });
+    show(Math.max(visible.indexOf(it), 0));
     lb.setAttribute("aria-hidden", "false");
     document.body.classList.add("modal-open");
     document.body.style.overflow = "hidden";
@@ -62,16 +70,16 @@
   }
 
   // Wire up grid items.
-  items.forEach(function (it, i) {
+  items.forEach(function (it) {
     it.addEventListener("click", function () {
-      open(i);
+      open(it);
     });
     // Keyboard: Enter/Space on a focused figure opens it.
     it.tabIndex = 0;
     it.addEventListener("keydown", function (e) {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        open(i);
+        open(it);
       }
     });
   });
