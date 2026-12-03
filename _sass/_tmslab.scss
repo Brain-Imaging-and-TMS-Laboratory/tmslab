@@ -2649,6 +2649,21 @@ body.modal-open {
   outline-offset: 2px;
 }
 
+/* Event albums (linked from news items): shown only when the page
+   is opened with the album's #anchor. */
+.tmslab-gallery-album {
+  display: none;
+  padding: 1rem 1.1rem 1.2rem;
+  margin-bottom: 2rem;
+  border-left: 3px solid var(--tmslab-clay, #b8654a);
+  background: rgba(184, 101, 74, 0.07);
+  border-radius: 0 8px 8px 0;
+}
+
+.tmslab-gallery-album:target {
+  display: block;
+}
+
 .tmslab-gallery-more-badge {
   position: absolute;
   inset: 0;

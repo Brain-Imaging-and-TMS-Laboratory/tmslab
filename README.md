@@ -20,6 +20,7 @@ Most day-to-day updates touch just one file. Commit the change on the `main` bra
 | 💰 | Grants and funding (including donor funding) |
 | 🏆 | Awards, scholarships, fellowships, travel awards |
 | 🎓 | Academic milestones (defenses, comprehensive exams, admissions) |
+| 🎤 | Conference presentations and talks |
 | 👋 | New lab members |
 | 🔬 | New equipment |
 | 🙏 | Placed before a "Special thanks to …" sentence inside any item |
@@ -74,7 +75,7 @@ Drop any `.jpg` / `.jpeg` / `.png` / `.webp` file into `assets/img/hero/`. It au
 
 ### Add a gallery photo
 
-Drop the file into the matching category subfolder of `assets/img/gallery/` (e.g. `conferences/`, `lab-life/`) with filename `YYYY-MM-DD_short-description.jpg`. Date becomes the caption label; filename (minus date) becomes the caption text. See `assets/img/gallery/README.md` for details.
+Drop the file into the matching category subfolder of `assets/img/gallery/` (e.g. `conferences/`, `lab-life/`) with filename `YYYY-MM-DD_short-description.jpg`. Date becomes the caption label; filename (minus date) becomes the caption text. If only the month is known, use `01` for the day (only month and year are shown). See `assets/img/gallery/README.md` for details.
 
 ### Edit a page (People, Research, Contact, Participate)
 

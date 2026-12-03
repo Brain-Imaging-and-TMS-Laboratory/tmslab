@@ -143,7 +143,7 @@ other|More Moments||
       we do `capitalize` once on the joined, space-normalized string
       rather than on each word. Matches the "Lab retreat" style.
     {%- endcomment -%}
-    {%- assign with_spaces = raw_caption | replace: "_", " " | replace: "-", " " -%}
+    {%- assign with_spaces = raw_caption | replace: "_", " " -%}
     {%- assign words = with_spaces | split: " " -%}
     {%- assign caption = "" -%}
     {%- for w in words -%}
@@ -155,7 +155,10 @@ other|More Moments||
         {%- endif -%}
       {%- endif -%}
     {%- endfor -%}
-    {%- assign caption = caption | capitalize -%}
+    {%- comment -%} Uppercase the first letter only, so names and acronyms keep their case. {%- endcomment -%}
+    {%- assign cap_first = caption | slice: 0, 1 | upcase -%}
+    {%- assign cap_rest = caption | slice: 1, 300 -%}
+    {%- assign caption = cap_first | append: cap_rest -%}
 
     {%- comment -%} Path without extension → base for the -800/-1400 .webp copies. {%- endcomment -%}
     {%- assign stem_len = image.path.size | minus: image.extname.size -%}
@@ -237,6 +240,56 @@ other|More Moments||
 {%- endfor -%}
 {%- endcapture -%}
 
+{%- comment -%}
+  Event albums: a labelled set of photos that a news item can link to,
+  e.g. /gallery/#aac-tucson-2026-09. Each line is
+    anchor|Label|One-line description|filename prefix
+  Every photo whose filename starts with the prefix joins the album.
+  An album is shown only when the page is opened with its #anchor;
+  the photos also stay in their normal section below.
+{%- endcomment -%}
+{%- capture gallery_albums -%}
+aac-tucson-2026-09|AAC Tucson · Sep 2026|The lab at the Arizona Alzheimer's Consortium conference in Tucson.|2026-09-17_AAC_Tucson
+{%- endcapture -%}
+{%- assign gallery_albums = gallery_albums | split: ";" -%}
+{%- capture albums_html -%}
+{%- for a in gallery_albums -%}
+  {%- assign a_parts = a | strip | split: "|" -%}
+  {%- assign album_prefix = a_parts[3] -%}
+  {%- assign album_items = "" | split: "" -%}
+  {%- for image in gallery_images -%}
+    {%- assign segs = image.basename | split: "-" -%}
+    {%- assign last_seg = segs | last -%}
+    {%- if last_seg == "480" or last_seg == "800" or last_seg == "1400" -%}{%- continue -%}{%- endif -%}
+    {%- assign head = image.basename | slice: 0, album_prefix.size -%}
+    {%- if head != album_prefix -%}{%- continue -%}{%- endif -%}
+    {%- assign stem_len = image.path.size | minus: image.extname.size -%}
+    {%- assign stem = image.path | slice: 0, stem_len -%}
+    {%- assign a_caption = image.basename | slice: 11, 300 | replace: "_", " " -%}
+    {%- capture meta -%}{{ image.basename }}|{{ stem }}|{{ a_caption }}{%- endcapture -%}
+    {%- assign album_items = album_items | push: meta -%}
+  {%- endfor -%}
+  {%- assign album_items = album_items | sort -%}
+  {%- if album_items.size > 0 -%}
+  <section class="tmslab-gallery-section tmslab-gallery-album" id="{{ a_parts[0] }}" data-gallery-section="album-{{ a_parts[0] }}">
+    <div class="tmslab-gallery-section-head">
+      <h2 class="tmslab-gallery-section-title">{{ a_parts[1] }}</h2>
+      <p class="tmslab-gallery-section-blurb">{{ a_parts[2] }}</p>
+      <span class="tmslab-gallery-section-count">{{ album_items.size }} photos</span>
+    </div>
+    <div class="tmslab-gallery-more">
+    {%- for item in album_items -%}
+      {%- assign parts = item | split: "|" -%}
+      <figure class="tmslab-gallery-item" data-caption="{{ parts[2] | escape }}" data-full="{{ parts[1] | append: '-1400.webp' | relative_url }}">
+        <img src="{{ parts[1] | append: '-480.webp' | relative_url }}" srcset="{{ parts[1] | append: '-480.webp' | relative_url }} 480w, {{ parts[1] | append: '-800.webp' | relative_url }} 800w" sizes="(max-width: 700px) 50vw, 220px" alt="{{ parts[2] | escape }}">
+      </figure>
+    {%- endfor -%}
+    </div>
+  </section>
+  {%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+
 {% if total_count == 0 %}
   <p class="tmslab-gallery-empty">Photos coming soon.</p>
 {% else %}
@@ -244,6 +297,7 @@ other|More Moments||
     <nav class="tmslab-gallery-nav" aria-label="Photo collections">
       {{ nav_html }}
     </nav>
+    {{ albums_html }}
     {{ sections_html }}
   </div>
 
