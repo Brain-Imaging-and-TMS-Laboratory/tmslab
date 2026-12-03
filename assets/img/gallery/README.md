@@ -25,7 +25,8 @@ Examples:
 Rules:
 - Use the actual date the photo was taken
 - Use underscores `_` between words (will display as spaces)
-- Lowercase letters only
+- Capital letters are kept as typed, so write names and acronyms the way they should read (`AAC_Tucson`, `Ying-hui`)
+- If you only know the month, use `01` for the day — only the month and year are shown
 - Supported formats: `.jpg`, `.jpeg`, `.png`, `.webp`
 
 ## What happens on the gallery page
@@ -40,3 +41,14 @@ Rules:
 - sorted after all dated photos
 
 So if you want a clean photo-only thumbnail, you can drop a file in with any name (e.g., `IMG_2938.jpg`). If you want it labeled, rename to the `YYYY-MM-DD_description.jpg` format.
+
+## Event albums (linking a news item to a set of photos)
+
+Give every photo from one event the same start of the filename, e.g.
+`2026-09-17_AAC_Tucson_...jpg`, then add one line to the `gallery_albums`
+list near the bottom of `_pages/gallery.md`:
+
+    anchor|Label|One-line description|filename prefix
+
+A news item can then link to `/tmslab/gallery/#anchor`, which opens the
+gallery with that labelled album at the top.
